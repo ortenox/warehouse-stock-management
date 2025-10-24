@@ -1,0 +1,6 @@
+pandas
+sqlalchemy
+faker
+pyyaml
+tqdm
+psycopg2-binary

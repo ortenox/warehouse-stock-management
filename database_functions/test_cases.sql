@@ -1,0 +1,1 @@
+SELECT record_stock_movement(1,1,'IN',100,'PO',1,'Test');

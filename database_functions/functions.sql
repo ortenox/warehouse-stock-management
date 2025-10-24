@@ -1,0 +1,1 @@
+CREATE OR REPLACE FUNCTION record_stock_movement(...) RETURNS JSON AS $$ BEGIN RETURN '{}'::json; END; $$ LANGUAGE plpgsql;

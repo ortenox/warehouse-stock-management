@@ -1,0 +1,1 @@
+def run(): print('Calculating financial metrics...')
